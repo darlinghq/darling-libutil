@@ -41,6 +41,7 @@
 
 #include <unistd.h>
 #include <stdbool.h>
+#include <util.h>
 
 #ifdef _SYS_PARAM_H_
 /* for pidfile.c */
