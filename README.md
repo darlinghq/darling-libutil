@@ -2,7 +2,7 @@
 
 ## Upstream URL
 
-https://github.com/apple-oss-distributions/libutil/tree/libutil-58.40.2
+https://github.com/apple-oss-distributions/libutil/tree/libutil-73
 
 ## Updating Source
 
